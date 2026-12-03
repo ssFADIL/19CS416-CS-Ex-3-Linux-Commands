@@ -349,3 +349,4 @@ find <directory> -name <file_name>
 
 
 ## Result
+Thus, this experiment helped in understanding the fundamentals of Linux commands and Bash scripting for automation and system management.
