@@ -335,6 +335,17 @@ The `find` command is used to search for files in a directory hierarchy.
 find <directory> -name <file_name>
 ```
 
-**Output:**
+## Output
+
+<img width="820" height="582" alt="Screenshot 2026-12-03 140833" src="https://github.com/user-attachments/assets/9d7d7db2-0ce2-4c76-9cf4-8482983fa8a3" />
+
+<img width="735" height="763" alt="Screenshot 2026-12-03 140842" src="https://github.com/user-attachments/assets/33adbdc0-ebed-448a-953d-233ec8b20c35" />
+
+<img width="521" height="117" alt="Screenshot 2026-12-03 140848" src="https://github.com/user-attachments/assets/e9779c56-c6ff-4531-8484-872d9b506966" />
+
+<img width="929" height="698" alt="Screenshot 2026-12-03 140854" src="https://github.com/user-attachments/assets/28482c28-ef04-4850-aed6-3a3fbca6f52f" />
+
+<img width="600" height="517" alt="Screenshot 2026-12-03 140901" src="https://github.com/user-attachments/assets/ec3b7800-c408-493a-9b49-98cef90612ab" />
+
 
 ## Result
